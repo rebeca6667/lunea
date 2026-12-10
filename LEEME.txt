@@ -1,0 +1,38 @@
+LUNÉA — BLUE CHROME Y2K
+Proyecto integrador final | Herramientas de Desarrollo Web I
+
+CONTENIDO DEL ZIP
+- index.html: página principal del sitio web.
+- style.css: diseño visual, efectos y adaptación responsive.
+- imagenes/: fotografías reales del proyecto original y recursos gráficos.
+- LEEME.txt: estas instrucciones.
+
+CÓMO ABRIR
+1. Descarga y extrae el ZIP.
+2. Abre la carpeta Lunea_Y2K en Visual Studio Code.
+3. Abre index.html con Live Server (o directamente en el navegador).
+4. Mantén index.html, style.css y la carpeta imagenes en la misma estructura.
+
+CÓMO PUBLICAR EN GITHUB PAGES
+1. Crea o abre el repositorio de Lunéa en GitHub.
+2. Sube TODOS los archivos y la carpeta imagenes.
+3. En Settings > Pages, selecciona Deploy from a branch.
+4. Selecciona la rama main y la carpeta /(root), y guarda.
+5. Espera a que GitHub Pages publique el sitio y prueba el enlace público.
+
+CARACTERÍSTICAS
+- Estructura HTML5 semántica (header, nav, main, section, article y footer).
+- Estilos CSS3, diseño responsive y efectos visuales Y2K.
+- Identidad azul hielo, azul eléctrico, plateado cromado y blanco.
+- Navegación interna entre secciones.
+- Imágenes del negocio y texto alternativo.
+- Enlace externo a una búsqueda de ubicación de Villa de Ramos en Google Maps.
+- Recursos locales organizados en la carpeta imagenes.
+
+IMPORTANTE ANTES DE ENTREGAR
+- Revisa el sitio en computadora y celular.
+- Comprueba que todas las imágenes se carguen y que los enlaces funcionen.
+- Confirma que el enlace de GitHub Pages sea público y accesible.
+- Los datos de contacto específicos no se añadieron porque no se proporcionó un teléfono,
+  correo o perfil oficial del negocio. No publiques datos inventados.
+- Las fuentes Orbitron y Comfortaa se cargan desde Google Fonts; requieren Internet.
